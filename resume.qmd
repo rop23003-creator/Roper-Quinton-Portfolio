@@ -1,6 +1,6 @@
 ---
 layout: cv
-title: Isaac Newtons's CV
+title: Quinton Roper's CV
 ---
 # Quinton Roper
 Biostatistics Major Creative Writing Minor
